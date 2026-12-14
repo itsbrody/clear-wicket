@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+### Added
+
+- Container image on `ghcr.io/itsbrody/clear-wicket` for `linux/amd64` and `linux/arm64`, built by a release workflow on every `v*` tag. The Quick Start image reference now resolves.
+
 ## 1.1.0
 
 ### Added
